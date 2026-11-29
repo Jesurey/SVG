@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learning Task 5.1 - SVG Graphical Art</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+    .art-card {
+      background: #ffffff;
+      padding: 10px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+    svg {
+      border: 2px solid #f08080;
+      display: block;
+      background: #ffffff;
+    }
+    p {
+      margin: 10px 0 2px;
+      font-size: 13px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Line and Circle -->
+  <div class="art-card">
+    <svg width="200" height="300" viewBox="0 0 200 300">
+      <line x1="0" y1="70" x2="200" y2="70" stroke="#f08080" stroke-width="2"/>
+      <line x1="0" y1="150" x2="200" y2="150" stroke="#f08080" stroke-width="2"/>
+      <line x1="0" y1="230" x2="200" y2="230" stroke="#f08080" stroke-width="2"/>
+      <line x1="70" y1="0" x2="70" y2="300" stroke="#f08080" stroke-width="2"/>
+      <line x1="140" y1="0" x2="140" y2="300" stroke="#f08080" stroke-width="2"/>
+
+      <circle cx="45" cy="45" r="28" fill="none" stroke="#f08080" stroke-width="4"/>
+      <circle cx="45" cy="45" r="14" fill="#00b4b4"/>
+      <circle cx="115" cy="45" r="24" fill="none" stroke="#f08080" stroke-width="4"/>
+      <circle cx="115" cy="45" r="10" fill="#f08080"/>
+
+      <circle cx="85" cy="115" r="26" fill="none" stroke="#f08080" stroke-width="4"/>
+      <circle cx="85" cy="115" r="12" fill="#00b4b4"/>
+      <circle cx="165" cy="115" r="24" fill="none" stroke="#f08080" stroke-width="4"/>
+      <circle cx="165" cy="115" r="10" fill="#00b4b4"/>
+
+      <circle cx="45" cy="200" r="28" fill="none" stroke="#f08080" stroke-width="4"/>
+      <circle cx="45" cy="200" r="12" fill="#00b4b4"/>
+      <circle cx="115" cy="245" r="32" fill="none" stroke="#f08080" stroke-width="4"/>
+      <circle cx="115" cy="245" r="16" fill="#00b4b4"/>
+    </svg>
+    <p>1. Line and Circle</p>
+  </div>
+
+  <!-- 2. Circle and Rectangle -->
+  <div class="art-card">
+    <svg width="200" height="300" viewBox="0 0 200 300">
+      <!-- Teal Rectangles -->
+      <rect x="0" y="0" width="200" height="60" fill="#00b4b4"/>
+      <rect x="0" y="80" width="200" height="60" fill="#00b4b4"/>
+      <rect x="0" y="160" width="200" height="60" fill="#00b4b4"/>
+      <rect x="0" y="240" width="200" height="60" fill="#00b4b4"/>
+
+      <!-- Pink/Coral Dividers -->
+      <rect x="0" y="60" width="200" height="20" fill="#f08080"/>
+      <rect x="0" y="140" width="200" height="20" fill="#f08080"/>
+      <rect x="0" y="220" width="200" height="20" fill="#f08080"/>
+
+      <!-- Circles -->
+      <circle cx="30" cy="30" r="9" fill="#f08080"/>
+      <circle cx="80" cy="30" r="9" fill="#f08080"/>
+      <circle cx="130" cy="30" r="9" fill="#f08080"/>
+      <circle cx="175" cy="30" r="9" fill="#f08080"/>
+
+      <circle cx="45" cy="110" r="9" fill="#f08080"/>
+      <circle cx="100" cy="110" r="9" fill="#f08080"/>
+      <circle cx="155" cy="110" r="9" fill="#f08080"/>
+
+      <circle cx="30" cy="190" r="9" fill="#f08080"/>
+      <circle cx="80" cy="190" r="9" fill="#f08080"/>
+      <circle cx="130" cy="190" r="9" fill="#f08080"/>
+      <circle cx="175" cy="190" r="9" fill="#f08080"/>
+
+      <circle cx="45" cy="270" r="9" fill="#f08080"/>
+      <circle cx="100" cy="270" r="9" fill="#f08080"/>
+      <circle cx="155" cy="270" r="9" fill="#f08080"/>
+    </svg>
+    <p>2. Circle and Rectangle</p>
+  </div>
+
+  <!-- 3. Polyline and Circle -->
+  <div class="art-card">
+    <svg width="200" height="300" viewBox="0 0 200 300">
+      <polyline points="0,35 33,10 66,35 100,10 133,35 166,10 200,35" fill="none" stroke="#f08080" stroke-width="14"/>
+      <polyline points="0,60 33,35 66,60 100,35 133,60 166,35 200,60" fill="none" stroke="#00b4b4" stroke-width="14"/>
+      <polyline points="0,85 33,60 66,85 100,60 133,85 166,60 200,85" fill="none" stroke="#ffd166" stroke-width="14"/>
+      <polyline points="0,110 33,85 66,110 100,85 133,110 166,85 200,110" fill="none" stroke="#e63946" stroke-width="14"/>
+
+      <!-- Row of Circles -->
+      <circle cx="33" cy="150" r="14" fill="#a8a8a8"/>
+      <circle cx="100" cy="150" r="14" fill="#a8a8a8"/>
+      <circle cx="166" cy="150" r="14" fill="#a8a8a8"/>
+
+      <polyline points="0,205 33,180 66,205 100,180 133,205 166,180 200,205" fill="none" stroke="#f08080" stroke-width="14"/>
+      <polyline points="0,230 33,205 66,230 100,205 133,230 166,205 200,230" fill="none" stroke="#00b4b4" stroke-width="14"/>
+      <polyline points="0,255 33,230 66,255 100,230 133,255 166,230 200,255" fill="none" stroke="#ffd166" stroke-width="14"/>
+      <polyline points="0,280 33,255 66,280 100,255 133,280 166,255 200,280" fill="none" stroke="#e63946" stroke-width="14"/>
+    </svg>
+    <p>3. Polyline and Circle</p>
+  </div>
+
+  <!-- 4. Polygon and Ellipse -->
+  <div class="art-card">
+    <svg width="200" height="300" viewBox="0 0 200 300">
+      <!-- Top Chevron Polygons -->
+      <polygon points="0,15 50,45 100,15 150,45 200,15 200,32 150,62 100,32 50,62 0,32" fill="#f08080"/>
+      <polygon points="0,32 50,62 100,32 150,62 200,32 200,49 150,79 100,49 50,79 0,49" fill="#00b4b4"/>
+      <polygon points="0,49 50,79 100,49 150,79 200,49 200,66 150,96 100,66 50,96 0,66" fill="#ffd166"/>
+      <polygon points="0,66 50,96 100,66 150,96 200,66 200,83 150,113 100,83 50,113 0,83" fill="#e63946"/>
+
+      <!-- Center Ellipses -->
+      <ellipse cx="35" cy="150" rx="14" ry="22" fill="#a8a8a8"/>
+      <ellipse cx="100" cy="150" rx="14" ry="22" fill="#a8a8a8"/>
+      <ellipse cx="165" cy="150" rx="14" ry="22" fill="#a8a8a8"/>
+
+      <!-- Bottom Chevron Polygons -->
+      <polygon points="0,190 50,220 100,190 150,220 200,190 200,207 150,237 100,207 50,237 0,207" fill="#f08080"/>
+      <polygon points="0,207 50,237 100,207 150,237 200,207 200,224 150,254 100,224 50,254 0,224" fill="#00b4b4"/>
+      <polygon points="0,224 50,254 100,224 150,254 200,224 200,241 150,271 100,241 50,271 0,241" fill="#ffd166"/>
+      <polygon points="0,241 50,271 100,241 150,271 200,241 200,258 150,288 100,258 50,288 0,258" fill="#e63946"/>
+    </svg>
+    <p>4. Polygon and Ellipse</p>
+  </div>
+
+  <!-- 5. Circle, Line and Rectangle -->
+  <div class="art-card">
+    <svg width="200" height="300" viewBox="0 0 200 300">
+      <!-- Teal Horizontal Bars -->
+      <rect x="0" y="0" width="200" height="35" fill="#00b4b4"/>
+      <rect x="0" y="55" width="200" height="35" fill="#00b4b4"/>
+      <rect x="0" y="110" width="200" height="35" fill="#00b4b4"/>
+      <rect x="0" y="165" width="200" height="35" fill="#00b4b4"/>
+      <rect x="0" y="220" width="200" height="35" fill="#00b4b4"/>
+      <rect x="0" y="275" width="200" height="25" fill="#00b4b4"/>
+
+      <!-- Vertical Grid Lines -->
+      <line x1="25" y1="0" x2="25" y2="300" stroke="#f08080" stroke-width="3"/>
+      <line x1="55" y1="0" x2="55" y2="300" stroke="#f08080" stroke-width="3"/>
+      <line x1="85" y1="0" x2="85" y2="300" stroke="#f08080" stroke-width="3"/>
+      <line x1="115" y1="0" x2="115" y2="300" stroke="#f08080" stroke-width="3"/>
+      <line x1="145" y1="0" x2="145" y2="300" stroke="#f08080" stroke-width="3"/>
+      <line x1="175" y1="0" x2="175" y2="300" stroke="#f08080" stroke-width="3"/>
+
+      <!-- Pink Circles -->
+      <circle cx="25" cy="18" r="8" fill="#f08080"/>
+      <circle cx="55" cy="18" r="8" fill="#f08080"/>
+      <circle cx="85" cy="18" r="8" fill="#f08080"/>
+      <circle cx="115" cy="18" r="8" fill="#f08080"/>
+      <circle cx="145" cy="18" r="8" fill="#f08080"/>
+      <circle cx="175" cy="18" r="8" fill="#f08080"/>
+
+      <circle cx="25" cy="128" r="8" fill="#f08080"/>
+      <circle cx="55" cy="128" r="8" fill="#f08080"/>
+      <circle cx="85" cy="128" r="8" fill="#f08080"/>
+      <circle cx="115" cy="128" r="8" fill="#f08080"/>
+      <circle cx="145" cy="128" r="8" fill="#f08080"/>
+      <circle cx="175" cy="128" r="8" fill="#f08080"/>
+
+      <circle cx="25" cy="238" r="8" fill="#f08080"/>
+      <circle cx="55" cy="238" r="8" fill="#f08080"/>
+      <circle cx="85" cy="238" r="8" fill="#f08080"/>
+      <circle cx="115" cy="238" r="8" fill="#f08080"/>
+      <circle cx="145" cy="238" r="8" fill="#f08080"/>
+      <circle cx="175" cy="238" r="8" fill="#f08080"/>
+    </svg>
+    <p>5. Circle, Line and Rectangle</p>
+  </div>
+
+  <!-- 6. Polyline and Polygon -->
+  <div class="art-card">
+    <svg width="200" height="300" viewBox="0 0 200 300">
+      <!-- Teal Right Background Polygon -->
+      <polygon points="75,0 200,0 200,300 75,300 115,240 65,150 115,60" fill="#00b4b4"/>
+
+      <!-- Left Pink Zigzag Polylines -->
+      <polyline points="15,0 50,35 15,70 50,105 15,140 50,175 15,210 50,245 15,280 35,300" fill="none" stroke="#f08080" stroke-width="10"/>
+      <polyline points="45,0 80,35 45,70 80,105 45,140 80,175 45,210 80,245 45,280 65,300" fill="none" stroke="#f08080" stroke-width="10"/>
+      <polyline points="75,0 110,35 75,70 110,105 75,140 110,175 75,210 110,245 75,280 95,300" fill="none" stroke="#f08080" stroke-width="10"/>
+
+      <!-- Right Pink Diamond/Octagon Polygon -->
+      <polygon points="155,95 190,130 190,175 155,210 120,175 120,130" fill="#f08080"/>
+    </svg>
+    <p>6. Polyline and Polygon</p>
+  </div>
+ <div class="art-card">
+    <svg width="200" height="300" viewBox="0 0 200 300">
+      <!-- Rectangles (Background + Hanging Stems) -->
+      <rect x="0" y="0" width="200" height="300" fill="#00b4b4"/>
+      <rect x="33" y="0" width="4" height="75" fill="#ffffff"/>
+      <rect x="78" y="0" width="4" height="115" fill="#ffffff"/>
+      <rect x="123" y="0" width="4" height="85" fill="#ffffff"/>
+      <rect x="166" y="0" width="4" height="105" fill="#ffffff"/>
+
+      <!-- Circles -->
+      <circle cx="35" cy="75" r="14" fill="#f08080"/>
+      <circle cx="80" cy="115" r="18" fill="#f08080"/>
+      <circle cx="125" cy="85" r="14" fill="#f08080"/>
+      <circle cx="168" cy="105" r="16" fill="#f08080"/>
+
+      <!-- Ellipses -->
+      <ellipse cx="45" cy="165" rx="18" ry="12" fill="#8d5b4c"/>
+      <ellipse cx="100" cy="165" rx="22" ry="14" fill="#8d5b4c"/>
+      <ellipse cx="155" cy="165" rx="18" ry="12" fill="#8d5b4c"/>
+
+      <!-- Polylines -->
+      <polyline points="0,215 33,190 66,215 100,190 133,215 166,190 200,215" fill="none" stroke="#8d5b4c" stroke-width="14"/>
+      <polyline points="0,242 33,217 66,242 100,217 133,242 166,217 200,242" fill="none" stroke="#f08080" stroke-width="14"/>
+
+      <!-- Polygons -->
+      <polygon points="0,300 40,245 80,300" fill="#8d5b4c"/>
+      <polygon points="60,300 100,245 140,300" fill="#8d5b4c"/>
+      <polygon points="120,300 160,245 200,300" fill="#8d5b4c"/>
+    </svg>
+    <p>7. Circle, Rectangle, Polyline, Polygon and Ellipse</p>
+  </div>
