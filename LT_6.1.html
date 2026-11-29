@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SVG Text Art - Stick</title>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    svg {
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+  </style>
+</head>
+<body>
+
+  <svg width="900" height="780" viewBox="0 0 900 780" xmlns="http://w3.org">
+    <defs>
+      <!-- 3 Parallel Paths forming a thick diagonal wooden stick -->
+      <path id="stickLeft"   d="M 250,690 Q 375,450 560,130" />
+      <path id="stickCenter" d="M 272,702 Q 397,462 582,142" />
+      <path id="stickRight"  d="M 294,714 Q 419,474 604,154" />
+
+      <!-- Upper-Left Branch -->
+      <path id="branch1Top"    d="M 435,345 Q 350,265 235,195" />
+      <path id="branch1Bottom" d="M 426,358 Q 341,278 226,208" />
+
+      <!-- Mid-Right Branch -->
+      <path id="branch2Top"    d="M 442,405 Q 555,390 695,355" />
+      <path id="branch2Bottom" d="M 435,419 Q 548,404 688,369" />
+
+      <!-- Lower-Left Twig -->
+      <path id="twigLeft"      d="M 345,515 Q 260,485 170,475" />
+
+      <!-- Upper-Right Twig -->
+      <path id="twigRight"     d="M 510,235 Q 585,205 660,165" />
+
+      <!-- Tiny Sub-Twig off Branch 1 -->
+      <path id="subTwig"       d="M 325,260 Q 315,195 310,135" />
+    </defs>
+
+
+    <text font-size="22" font-weight="bold" fill="#4a2c11" letter-spacing="1">
+      <textPath href="#stickLeft">
+        stick stick stick stick stick stick stick stick stick stick stick stick stick stick stick stick
+      </textPath>
+    </text>
+
+    <text font-size="24" font-weight="bold" fill="#6b4226" letter-spacing="1">
+      <textPath href="#stickCenter">
+        STICK STICK STICK STICK STICK STICK STICK STICK STICK STICK STICK STICK STICK STICK
+      </textPath>
+    </text>
+
+    <text font-size="22" font-weight="bold" fill="#4a2c11" letter-spacing="1">
+      <textPath href="#stickRight">
+        stick stick stick stick stick stick stick stick stick stick stick stick stick stick stick stick
+      </textPath>
+    </text>
+
+    <!-- Upper-Left Branch -->
+    <text font-size="16" font-weight="bold" fill="#5c3a21" letter-spacing="1">
+      <textPath href="#branch1Top">
+        branch branch branch branch branch branch branch
+      </textPath>
+    </text>
+    <text font-size="15" fill="#7f5539" letter-spacing="1">
+      <textPath href="#branch1Bottom">
+        branch branch branch branch branch branch branch
+      </textPath>
+    </text>
+
+    <!-- Mid-Right Branch -->
+    <text font-size="16" font-weight="bold" fill="#5c3a21" letter-spacing="1">
+      <textPath href="#branch2Top">
+        branch branch branch branch branch branch branch
+      </textPath>
+    </text>
+    <text font-size="15" fill="#7f5539" letter-spacing="1">
+      <textPath href="#branch2Bottom">
+        branch branch branch branch branch branch branch
+      </textPath>
+    </text>
+
+    <!-- Twigs -->
+    <text font-size="14" font-weight="bold" fill="#7f5539" letter-spacing="1">
+      <textPath href="#twigLeft">
+        twig twig twig twig twig twig twig
+      </textPath>
+    </text>
+
+    <text font-size="14" font-weight="bold" fill="#7f5539" letter-spacing="1">
+      <textPath href="#twigRight">
+        twig twig twig twig twig twig
+      </textPath>
+    </text>
+
+    <text font-size="13" font-weight="bold" fill="#8c5e35" letter-spacing="1">
+      <textPath href="#subTwig">
+        twig twig twig twig twig
+      </textPath>
+    </text>
+  </svg>
+
+</body>
+</html>
