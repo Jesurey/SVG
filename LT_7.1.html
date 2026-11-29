@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learning Task 7.1 - HTML5 Canvas Graphical Art</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #808080;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 30px;
+    }
+    .canvas-card {
+      background: #9e9e9e;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+      text-align: center;
+    }
+    canvas {
+      display: block;
+      background: #b0b0b0;
+      border-radius: 4px;
+    }
+    p {
+      margin: 10px 0 2px;
+      font-size: 13px;
+      font-weight: bold;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="canvas-card">
+    <canvas id="art1" width="200" height="200"></canvas>
+    <p>1. Ice Cream Cone</p>
+  </div>
+
+  <div class="canvas-card">
+    <canvas id="art2" width="200" height="200"></canvas>
+    <p>2. Watermelon Slice</p>
+  </div>
+
+  <div class="canvas-card">
+    <canvas id="art3" width="200" height="200"></canvas>
+    <p>3. Fried Egg</p>
+  </div>
+
+  <div class="canvas-card">
+    <canvas id="art4" width="200" height="200"></canvas>
+    <p>4. Popsicle</p>
+  </div>
+
+  <div class="canvas-card">
+    <canvas id="art5" width="200" height="200"></canvas>
+    <p>5. Hotdog</p>
+  </div>
+
+  <div class="canvas-card">
+    <canvas id="art6" width="200" height="200"></canvas>
+    <p>6. Avocado</p>
+  </div>
+
+  <div class="canvas-card">
+    <canvas id="art7" width="200" height="200"></canvas>
+    <p>7. Milk Carton</p>
+  </div>
+
+  <div class="canvas-card">
+    <canvas id="art8" width="200" height="200"></canvas>
+    <p>8. Onigiri</p>
+  </div>
+
+  <script>
+    // 1. Ice Cream Cone
+    const c1 = document.getElementById("art1").getContext("2d");
+    c1.fillStyle = "#f4a261";
+    c1.beginPath();
+    c1.moveTo(65, 95);
+    c1.lineTo(135, 95);
+    c1.lineTo(100, 185);
+    c1.closePath();
+    c1.fill();
+
+    c1.strokeStyle = "#e76f51";
+    c1.lineWidth = 3;
+    c1.beginPath();
+    c1.moveTo(80, 115); c1.lineTo(118, 138);
+    c1.moveTo(90, 145); c1.lineTo(109, 158);
+    c1.moveTo(120, 115); c1.lineTo(82, 138);
+    c1.stroke();
+
+    c1.fillStyle = "#ff8fa3";
+    c1.beginPath();
+    c1.arc(100, 78, 42, Math.PI, 0);
+    c1.fill();
+    c1.beginPath();
+    c1.arc(68, 86, 14, 0, Math.PI * 2);
+    c1.arc(100, 88, 15, 0, Math.PI * 2);
+    c1.arc(132, 86, 14, 0, Math.PI * 2);
+    c1.fill();
+
+    c1.fillStyle = "#e63946";
+    c1.beginPath();
+    c1.arc(100, 30, 10, 0, Math.PI * 2);
+    c1.fill();
+
+    // 2. Watermelon Slice
+    const c2 = document.getElementById("art2").getContext("2d");
+    c2.fillStyle = "#2a9d8f";
+    c2.beginPath();
+    c2.arc(100, 75, 78, 0, Math.PI);
+    c2.fill();
+
+    c2.fillStyle = "#e9f5db";
+    c2.beginPath();
+    c2.arc(100, 75, 67, 0, Math.PI);
+    c2.fill();
+
+    c2.fillStyle = "#ff595e";
+    c2.beginPath();
+    c2.arc(100, 75, 59, 0, Math.PI);
+    c2.fill();
+
+    c2.fillStyle = "#3d2c2e";
+    const seeds = [[75, 92], [100, 96], [125, 92], [88, 112], [112, 112]];
+    seeds.forEach(([x, y]) => {
+      c2.beginPath();
+      c2.ellipse(x, y, 3, 5, 0, 0, Math.PI * 2);
+      c2.fill();
+    });
+
+    // 3. Fried Egg
+    const c3 = document.getElementById("art3").getContext("2d");
+    c3.fillStyle = "#dcdcdc";
+    c3.beginPath();
+    c3.arc(95, 105, 65, 0, Math.PI * 2);
+    c3.arc(135, 85, 42, 0, Math.PI * 2);
+    c3.arc(65, 130, 38, 0, Math.PI * 2);
+    c3.fill();
+
+    c3.fillStyle = "#ffffff";
+    c3.beginPath();
+    c3.arc(95, 100, 62, 0, Math.PI * 2);
+    c3.arc(135, 80, 40, 0, Math.PI * 2);
+    c3.arc(65, 125, 36, 0, Math.PI * 2);
+    c3.fill();
+
+    c3.fillStyle = "#ffb703";
+    c3.beginPath();
+    c3.arc(100, 102, 28, 0, Math.PI * 2);
+    c3.fill();
+
+    c3.fillStyle = "#ffd166";
+    c3.beginPath();
+    c3.arc(91, 93, 7, 0, Math.PI * 2);
+    c3.fill();
+
+    // 4. Popsicle
+    const c4 = document.getElementById("art4").getContext("2d");
+    c4.fillStyle = "#d4a373";
+    c4.beginPath();
+    c4.roundRect(90, 125, 20, 55, 8);
+    c4.fill();
+
+    c4.fillStyle = "#4cc9f0";
+    c4.beginPath();
+    c4.roundRect(62, 25, 76, 110, [38, 38, 12, 12]);
+    c4.fill();
+
+    c4.fillStyle = "#3a86ff";
+    c4.beginPath();
+    c4.roundRect(78, 45, 12, 70, 6);
+    c4.roundRect(110, 45, 12, 70, 6);
+    c4.fill();
+
+    // 5. Hotdog
+    const c5 = document.getElementById("art5").getContext("2d");
+    c5.fillStyle = "#f4a261";
+    c5.beginPath();
+    c5.roundRect(35, 65, 130, 34, 17);
+    c5.roundRect(35, 102, 130, 34, 17);
+    c5.fill();
+
+    c5.fillStyle = "#d64545";
+    c5.beginPath();
+    c5.roundRect(22, 86, 156, 28, 14);
+    c5.fill();
+
+    c5.strokeStyle = "#ffd166";
+    c5.lineWidth = 5;
+    c5.lineCap = "round";
+    c5.beginPath();
+    c5.moveTo(42, 100);
+    for (let x = 42; x <= 155; x += 22) {
+      c5.quadraticCurveTo(x + 6, 91, x + 11, 100);
+      c5.quadraticCurveTo(x + 16, 109, x + 22, 100);
+    }
+    c5.stroke();
+
+    // 6. Avocado
+    const c6 = document.getElementById("art6").getContext("2d");
+    c6.fillStyle = "#386641";
+    c6.beginPath();
+    c6.ellipse(100, 122, 54, 62, 0, 0, Math.PI * 2);
+    c6.ellipse(100, 68, 36, 48, 0, 0, Math.PI * 2);
+    c6.fill();
+
+    c6.fillStyle = "#a7c957";
+    c6.beginPath();
+    c6.ellipse(100, 122, 46, 54, 0, 0, Math.PI * 2);
+    c6.ellipse(100, 68, 29, 40, 0, 0, Math.PI * 2);
+    c6.fill();
+
+    c6.fillStyle = "#7f4f24";
+    c6.beginPath();
+    c6.arc(100, 126, 24, 0, Math.PI * 2);
+    c6.fill();
+
+    c6.fillStyle = "#9c6644";
+    c6.beginPath();
+    c6.arc(92, 118, 6, 0, Math.PI * 2);
+    c6.fill();
+
+    // 7. Milk Carton
+    const c7 = document.getElementById("art7").getContext("2d");
+    c7.fillStyle = "#bde0fe";
+    c7.fillRect(60, 72, 80, 105);
+
+    c7.fillStyle = "#a2d2ff";
+    c7.beginPath();
+    c7.moveTo(60, 72);
+    c7.lineTo(100, 42);
+    c7.lineTo(140, 72);
+    c7.closePath();
+    c7.fill();
+
+    c7.fillStyle = "#4895ef";
+    c7.fillRect(72, 28, 56, 14);
+    c7.fillRect(60, 108, 80, 34);
+
+    c7.fillStyle = "#ffffff";
+    c7.beginPath();
+    c7.arc(100, 125, 11, 0, Math.PI * 2);
+    c7.fill();
+
+    // 8. Onigiri (Rice Ball)
+    const c8 = document.getElementById("art8").getContext("2d");
+    c8.fillStyle = "#f8f9fa";
+    c8.beginPath();
+    c8.moveTo(100, 35);
+    c8.quadraticCurveTo(165, 115, 155, 155);
+    c8.quadraticCurveTo(100, 172, 45, 155);
+    c8.quadraticCurveTo(35, 115, 100, 35);
+    c8.fill();
+
+    c8.fillStyle = "#2b2d42";
+    c8.beginPath();
+    c8.roundRect(76, 118, 48, 46, [8, 8, 4, 4]);
+    c8.fill();
+
+    c8.fillStyle = "#6c757d";
+    [[88, 82], [112, 86], [98, 98], [82, 105], [118, 105]].forEach(([x, y]) => {
+      c8.beginPath();
+      c8.arc(x, y, 2.5, 0, Math.PI * 2);
+      c8.fill();
+    });
+  </script>
+
+</body>
+</html>
